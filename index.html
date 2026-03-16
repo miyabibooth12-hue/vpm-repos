@@ -9,17 +9,29 @@
         .container { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: inline-block; max-width: 500px; width: 100%; box-sizing: border-box; }
         h2 { color: #333; margin-bottom: 20px; }
         p { color: #666; margin-bottom: 30px; line-height: 1.6; }
-        .btn { background-color: #0078d7; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; font-size: 16px; transition: background 0.3s; }
+        .btn { background-color: #0078d7; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; font-size: 16px; transition: background 0.3s; margin-bottom: 30px; }
         .btn:hover { background-color: #005a9e; }
+        .fallback { background-color: #f9f9f9; padding: 15px; border-radius: 5px; border: 1px solid #ddd; text-align: left; }
+        .fallback p { margin-top: 0; margin-bottom: 10px; font-size: 13px; color: #d9534f; font-weight: bold; }
+        input[type="text"] { width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; font-family: monospace; font-size: 14px; background-color: #fff; cursor: text; }
     </style>
 </head>
 <body>
     <div class="container">
         <h2>Avatar Duplicator<br>VCCリポジトリ</h2>
         <p>以下のボタンをクリックするとVCC（VRChat Creator Companion）が起動し、ツールが追加されます。</p>
+        
         <a href="vpm://addRepo?url=https://miyabibooth12-hue.github.io/vpm-repos/index.json" class="btn">
             VCCに追加する
         </a>
+
+        <div class="fallback">
+            <p>※ボタンが反応しない場合</p>
+            <span style="font-size: 13px; color: #555; display: block; margin-bottom: 10px;">
+                以下のURLをコピーし、VCC左下の「Settings」＞「Packages」＞右上の「Add Repository」に直接貼り付けて追加してください。
+            </span>
+            <input type="text" value="https://miyabibooth12-hue.github.io/vpm-repos/index.json" readonly onclick="this.select();">
+        </div>
     </div>
 </body>
 </html>
