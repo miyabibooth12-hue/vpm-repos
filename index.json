@@ -1,0 +1,23 @@
+{
+  "name": "Miyabi VPM Repository",
+  "id": "com.miyabi.vpm-repo",
+  "url": "https://miyabibooth12-hue.github.io/vpm-repos/index.json",
+  "author": "みやび",
+  "packages": {
+    "com.miyabi.avatar-duplicator": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.miyabi.avatar-duplicator",
+          "version": "1.0.0",
+          "displayName": "Avatar Duplicator",
+          "description": "アバター複製＆マテリアル・テクスチャ完全独立化ツール",
+          "unity": "2022.3",
+          "author": {
+            "name": "みやび"
+          },
+          "url": "https://miyabibooth12-hue.github.io/vpm-repos/AvatarDuplicator.zip"
+        }
+      }
+    }
+  }
+}
